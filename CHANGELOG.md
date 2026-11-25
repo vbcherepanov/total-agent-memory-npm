@@ -2,6 +2,13 @@
 
 All notable changes to the `total-agent-memory` npm wrapper.
 
+## [1.10.2] — 2026-11-25
+
+Targets server v15.0.1, a patch release with no schema changes.
+
+### Changed
+- `DEFAULT_SERVER_VERSION` bumped to `15.0.1`.
+
 ## [1.10.1] — 2026-11-16
 
 Targets server v15.0.0.
